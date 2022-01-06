@@ -1,6 +1,6 @@
 Welcome to the rssforever wiki!
 
-## dnsapi
+# dnsapi
 ### DNSAPI 是什么
 申请域名证书最重要的一环是验证域名的所有权,当用户提交申请时服务商会生成用于验证的 TXT 验证码.
 
